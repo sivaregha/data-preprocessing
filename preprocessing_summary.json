@@ -1,0 +1,53 @@
+{
+  "rows_before": 178,
+  "cols_before": 14,
+  "missing_before_total": 0,
+  "missing_before_by_column": {},
+  "duplicates_before": 0,
+  "categorical_columns_before": [
+    "Cultivar"
+  ],
+  "columns_renamed": {
+    "Cultivar": "cultivar",
+    "od280/od315_of_diluted_wines": "od280_od315_of_diluted_wines"
+  },
+  "dtype_conversions": [],
+  "duplicates_removed": 0,
+  "columns_dropped_high_missing": [],
+  "missing_after": 0,
+  "outliers_capped_per_column": {
+    "malic_acid": 3,
+    "ash": 3,
+    "alcalinity_of_ash": 4,
+    "magnesium": 4,
+    "proanthocyanins": 2,
+    "color_intensity": 4,
+    "hue": 1
+  },
+  "target_label_mapping": {
+    "0": "cultivar_1",
+    "1": "cultivar_2",
+    "2": "cultivar_3"
+  },
+  "one_hot_encoded": [],
+  "label_encoded": [
+    "cultivar"
+  ],
+  "standardized_columns": [
+    "alcohol",
+    "malic_acid",
+    "ash",
+    "alcalinity_of_ash",
+    "magnesium",
+    "total_phenols",
+    "flavanoids",
+    "nonflavanoid_phenols",
+    "proanthocyanins",
+    "color_intensity",
+    "hue",
+    "od280_od315_of_diluted_wines",
+    "proline"
+  ],
+  "rows_after": 178,
+  "cols_after": 14
+}
